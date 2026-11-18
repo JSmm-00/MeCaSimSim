@@ -260,3 +260,8 @@ h1, h2, h3 { color: var(--ink); text-wrap: balance; letter-spacing: -.02em; }
 .bugjob h2 em { font-style: normal; font-size: 14px; font-weight: 700; color: var(--accent); }
 .bugjob .bav { width: 32px; height: 32px; border-radius: 10px; object-fit: cover; }
 .desc .bt { font-weight: 600; color: var(--ink); }
+
+/* 오늘 본섭(릴리즈 노트 전) */
+.live-sum { margin: 0 0 18px; padding: 16px 20px; border-radius: 16px; background: var(--accent-soft); color: var(--ink2); font-size: 15px; line-height: 1.65; }
+.live-sum b { display: block; margin-bottom: 4px; color: var(--accent); font-size: 14px; }
+.group-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
