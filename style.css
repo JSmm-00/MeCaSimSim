@@ -265,3 +265,7 @@ h1, h2, h3 { color: var(--ink); text-wrap: balance; letter-spacing: -.02em; }
 .live-sum { margin: 0 0 18px; padding: 16px 20px; border-radius: 16px; background: var(--accent-soft); color: var(--ink2); font-size: 15px; line-height: 1.65; }
 .live-sum b { display: block; margin-bottom: 4px; color: var(--accent); font-size: 14px; }
 .group-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
+/* 11/19 본섭 노트 반영 */
+.new-tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; vertical-align: 1px; }
+.tipval { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 6px; background: #f2f4f6; color: var(--ink2); font-size: 13px; font-weight: 600; }
